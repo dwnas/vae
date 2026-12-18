@@ -19,6 +19,35 @@
 
 }
 
+
+@media screen and (max-width: 1000px) {
+    .grid-one {
+        display: block !important;
+    }
+    .content {
+        left: 0px !important;
+        top: 60px !important;
+    }
+    li {
+        margin-bottom: 5px !important;
+    }
+
+    .grid-one {
+        font-size: 19px !important;
+    }
+
+    .box {
+        width: calc(100vw - 16px - 10px);
+        min-width: 0% !important;
+    }
+}
+
+@media screen and (max-width: 500px) {
+    .my-button textarea, .my-button p {
+        display: none;
+    }
+}
+
 .blurple {
     color: var(--color-blurple);
     text-shadow: 0px 0px 1px var(--color-blurple);
